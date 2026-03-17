@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+coverage
+.nyc_output
+.pnpm-store
+src/generated/prisma/client

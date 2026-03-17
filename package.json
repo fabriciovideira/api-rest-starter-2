@@ -1,0 +1,65 @@
+{
+  "name": "api-rest-starter-2",
+  "version": "1.0.0",
+  "description": "Starter base for building APIs with Fastify, Prisma, Zod and Better Auth",
+  "author": {
+    "name": "Fabricio Videira",
+    "email": "develop.fabricio@gmail.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fabriciovideira/api-rest-starter-2"
+  },
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx --require tsconfig-paths/register src/app/server.ts",
+    "build": "tsc",
+    "start": "node dist/app/server.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:deploy": "prisma migrate deploy",
+    "prisma:studio": "prisma studio",
+    "docker:build": "node scripts/docker.js build",
+    "docker:push": "node scripts/docker.js push"
+  },
+  "keywords": [],
+  "packageManager": "pnpm@10.30.3",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "24",
+    "@types/pg": "^8.18.0",
+    "eslint": "9.39.2",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-simple-import-sort": "12.1.1",
+    "globals": "^17.3.0",
+    "prettier": "3.8.1",
+    "prisma": "7.4.0",
+    "tsconfig-paths": "^4.2.0",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.56.0"
+  },
+  "dependencies": {
+    "@better-auth/prisma-adapter": "^1.5.5",
+    "@fastify/autoload": "^6.3.1",
+    "@fastify/cors": "11.2.0",
+    "@fastify/sensible": "^6.0.4",
+    "@fastify/swagger": "9.7.0",
+    "@prisma/adapter-pg": "7.4.0",
+    "@prisma/client": "7.4.0",
+    "@scalar/fastify-api-reference": "1.44.20",
+    "better-auth": "1.4.18",
+    "dayjs": "^1.11.19",
+    "dotenv": "17.3.1",
+    "fastify": "5.7.4",
+    "fastify-plugin": "^5.1.0",
+    "fastify-type-provider-zod": "6.1.0",
+    "pg": "^8.20.0",
+    "zod": "4.3.6"
+  }
+}
